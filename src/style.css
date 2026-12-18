@@ -77,6 +77,12 @@ canvas {
   font-weight: bold;
 }
 
+.high-score {
+  font-size: 1.5em;
+  color: #4ec9b0;
+  font-weight: bold;
+}
+
 .pattern-preview {
   margin-top: 10px;
 }
